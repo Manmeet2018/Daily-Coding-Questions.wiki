@@ -1,7 +1,7 @@
 # 84. Largest Rectangle in Histogram
 ## Hard -> Level
 
-1771
+Leet Code -> 1771
 
 45
 
