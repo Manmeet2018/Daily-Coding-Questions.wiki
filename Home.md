@@ -1,5 +1,5 @@
-84. Largest Rectangle in Histogram
-Hard
+# 84. Largest Rectangle in Histogram
+## Hard -> Level
 
 1771
 
